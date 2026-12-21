@@ -16,20 +16,6 @@ Security teams running bounty programmes drown in the same three problems: dupli
 
 ---
 
-## Screenshots
-
-> _Placeholders — drop PNGs into `docs/screenshots/` and update the paths._
-
-| Dashboard | Finding & report |
-| --- | --- |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Finding report](docs/screenshots/finding-report.png) |
-
-| Findings queue | Dedupe flag |
-| --- | --- |
-| ![Findings](docs/screenshots/findings.png) | ![Duplicate flag](docs/screenshots/dedupe-flag.png) |
-
----
-
 ## Features
 
 - **Workspaces (tenants)** — create any number of organisations; membership is per-workspace.
